@@ -1,0 +1,5 @@
+php runMod1Tests.php
+
+php runMod2Tests.php
+
+php runMod3Tests.php
